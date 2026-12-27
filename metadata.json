@@ -1,0 +1,6 @@
+{
+  "name": "MOBIX",
+  "description": "One AI. Every Answer. Unlimited Possibilities. An intelligent conversational AI assistant with real-time streaming, web search grounding, deep research, multimodal file understanding, voice input/output, math, code highlighting, and interactive charts.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
